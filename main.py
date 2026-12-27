@@ -12,4 +12,4 @@ class Solution:
 
 Solution().findMedianSortedArrays([1, 2], [3, 4])
 
-    
+    #this is a weird one honestly. 
